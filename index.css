@@ -860,3 +860,22 @@ address {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* Facebook: publicaciones y transmisiones recientes */
+#transmisiones { scroll-margin-top: 150px; }
+.facebook-feed {
+  width: 100%;
+  max-width: 500px;
+  margin: 28px auto 22px;
+  overflow: hidden;
+  border-radius: var(--radius-medium);
+  box-shadow: var(--shadow-medium);
+  background: var(--white);
+  min-height: 700px;
+}
+.facebook-feed iframe {
+  display: block;
+  width: 100%;
+  height: 700px;
+  border: 0;
+}
